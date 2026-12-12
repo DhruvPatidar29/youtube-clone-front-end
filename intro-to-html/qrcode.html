@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Canteen sync</title>
+</head>
+
+<body>
+
+<h2>Table 0 QR</h2>
+<div id="table0"></div>
+
+<h2>Table 1 QR</h2>
+<div id="table1"></div>
+
+<h2>Table 2 QR</h2>
+<div id="table2"></div>
+
+<h2>Table 3 QR</h2>
+<div id="table3"></div>
+
+<h2>Table 4 QR</h2>
+<div id="table4"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+new QRCode(document.getElementById("table1"), {
+    text: "http://10.186.254.83:3000?table=1" ,
+   width: 200,
+    height: 200
+});
+
+new QRCode(document.getElementById("table2"), {
+    text: "http://10.186.254.83:3000?table=2",
+    width: 200,
+    height: 200
+});
+
+new QRCode(document.getElementById("table3"), {
+    text: "http://10.186.254.83:3000?table=3",
+    width: 200,
+    height: 200
+});
+
+new QRCode(document.getElementById("table4"), {
+    text: "http://10.186.254.83:3000?table=4",
+    width: 200,
+    height: 200
+});
+
+new QRCode(document.getElementById("table0"), {
+    text: "http://10.186.254.83:3000?table0",
+    width: 200,
+    height: 200
+});
+
+</script>
+
+</body>
+</html>
